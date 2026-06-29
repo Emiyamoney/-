@@ -1,0 +1,11 @@
+{
+  "n_train": 5000,
+  "n_test": 2000,
+  "svd_factors": 50,
+  "svd_epochs": 3,
+  "mlp_epochs": 3,
+  "batch_size": 2048,
+  "main_input_dim": 129,
+  "act_input_dim": 30,
+  "note": "Quick test run (5k samples) with 3 MLP epochs. Full run uses 670k samples with the same 3-epoch MLP configuration."
+}

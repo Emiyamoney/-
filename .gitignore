@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.next/
+.vercel/
+.env
+*.log
+training set/
+test set/
+training set(3).zip
+test set (3).zip
